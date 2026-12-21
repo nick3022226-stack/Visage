@@ -11,6 +11,11 @@ This repository contains an Android application package (APK) for the app with a
 
 ![Visage warning screen: no inappropriate behavior and no swearing](assets/visage-warning.png)
 
+**WARNING**
+
+1. *No being inappropriate.*
+2. *No swearing.*
+
 ## Website
 
 Visit the [Visage website](https://8328-iuby6okpqh61p1kfjc66p-8ae84034.us5.manus.computer/).
