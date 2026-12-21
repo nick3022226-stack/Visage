@@ -38,7 +38,8 @@ Read the [How to take care of Visage tutorial](./docs/visage-care-guide.md) for 
 
 ## Setup and installation
 
-[Play the Visage setup and installation video](https://nick3022226-stack.github.io/Visage/setup.html)
+- [Play the Visage app trailer](https://nick3022226-stack.github.io/Visage/)
+- [Play the Visage setup and installation video](https://nick3022226-stack.github.io/Visage/setup.html)
 
 ### Get the repository
 
