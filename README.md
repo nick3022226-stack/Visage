@@ -26,7 +26,7 @@ Visit the [Visage website](https://8328-iuby6okpqh61p1kfjc66p-8ae84034.us5.manus
 
 ## App trailer
 
-[Watch the Visage app trailer](./media/visage-app-trailer.mp4) (5-second silent brand reveal).
+[Play the Visage app trailer](https://nick3022226-stack.github.io/Visage/)
 
 ## About Visage
 
@@ -38,7 +38,7 @@ Read the [How to take care of Visage tutorial](./docs/visage-care-guide.md) for 
 
 ## Setup and installation
 
-[Play the Visage setup and installation video](https://nick3022226-stack.github.io/Visage/)
+[Play the Visage setup and installation video](https://nick3022226-stack.github.io/Visage/setup.html)
 
 ### Get the repository
 
