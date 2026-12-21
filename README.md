@@ -32,9 +32,37 @@ Visit the [Visage website](https://8328-iuby6okpqh61p1kfjc66p-8ae84034.us5.manus
 
 Open the [standalone About Visage page](./about-visage.html).
 
-## Download
+## Setup and installation
 
-Download [`visage.apk`](./visage.apk) from this repository. On an Android device, open the downloaded APK to install it. Android may ask you to allow installation from the app or browser used to download the file.
+### Get the repository
+
+Clone the repository if you want a local copy of the APK, documentation, assets, and tests:
+
+```sh
+git clone https://github.com/nick3022226-stack/Visage.git
+cd Visage
+```
+
+The repository contains the prebuilt APK and supporting project files, but not the Android application source code or Gradle build files. You can install the provided APK, but you cannot rebuild the Android app from this repository.
+
+### Install Visage on Android
+
+1. Download [`visage.apk`](./visage.apk) to your Android device.
+2. Open the downloaded APK and review Android's installation prompt.
+3. If Android asks, allow your browser or file manager to install unknown apps for this installation, then return to the installer. Avoid enabling this permission for apps you do not trust.
+4. Tap **Install** and open Visage when installation finishes.
+
+The APK requires Android 7.0 (API 24) or newer. Android's exact prompts vary by device and version. Only install APKs you trust.
+
+### Run the repository documentation test
+
+Python 3 is required; the test uses only Python's standard library. From the repository root, run:
+
+```sh
+python3 tests/test_pockettts_parameters.py
+```
+
+This checks the documented PocketTTS setup text in the README. It does not build or run the Android app or verify PocketTTS runtime behavior.
 
 ## APK details
 
