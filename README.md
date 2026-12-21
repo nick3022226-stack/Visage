@@ -24,6 +24,10 @@ This repository contains an Android application package (APK) for the app with a
 
 Visit the [Visage website](https://8328-iuby6okpqh61p1kfjc66p-8ae84034.us5.manus.computer/).
 
+## App trailer
+
+[Watch the Visage app trailer](./media/visage-app-trailer.mp4) (5-second silent brand reveal).
+
 ## About Visage
 
 Open the [standalone About Visage page](./about-visage.html).
