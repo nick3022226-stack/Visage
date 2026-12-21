@@ -24,6 +24,10 @@ This repository contains an Android application package (APK) for the app with a
 
 Visit the [Visage website](https://8328-iuby6okpqh61p1kfjc66p-8ae84034.us5.manus.computer/).
 
+## About Visage
+
+Open the [standalone About Visage page](./about-visage.html).
+
 ## Download
 
 Download [`visage.apk`](./visage.apk) from this repository. On an Android device, open the downloaded APK to install it. Android may ask you to allow installation from the app or browser used to download the file.
