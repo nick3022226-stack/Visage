@@ -111,6 +111,19 @@ Download [`visage.apk`](./visage.apk) from this repository. On an Android device
 51. I'm scared
 52. I did it!
 
+## Unofficial PocketTTS setup
+
+### How to set up PocketTTS generation parameters
+
+1. Press **IMPORT REFERENCE VOICE (.WAV)** to import your reference voice.
+2. Set **Temperature** to `0.3`.
+3. Set **LSD steps** to `1`.
+4. Set **CPU threads** to `4`.
+5. Set **Pause after sentence** to `0 ms`.
+6. Set **Maximum text tokens per segment** to `15`.
+
+After setting all six parameters, press **SAVE SELECTION AND PARAMETERS** to save your settings.
+
 ## Automated analysis
 
 The [Analyze APK workflow](.github/workflows/analyze-apk.yml) runs on pushes and pull requests. It checks the APK archive, reports its SHA-256 and Android manifest metadata, lists the DEX files, and uploads an analysis report as a workflow artifact.
