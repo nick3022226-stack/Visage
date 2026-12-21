@@ -7,6 +7,10 @@
 
 This repository contains an Android application package (APK) for the app with application ID `com.app.visagecompanion`.
 
+## Family-friendly rules
+
+![Visage warning screen: no inappropriate behavior and no swearing](assets/visage-warning.png)
+
 ## Website
 
 Visit the [Visage website](https://8328-iuby6okpqh61p1kfjc66p-8ae84034.us5.manus.computer/).
