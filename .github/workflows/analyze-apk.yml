@@ -15,6 +15,9 @@ jobs:
       - name: Check out repository
         uses: actions/checkout@v4
 
+      - name: Test PocketTTS parameter instructions
+        run: python3 tests/test_pockettts_parameters.py
+
       - name: Set up Java
         uses: actions/setup-java@v4
         with:

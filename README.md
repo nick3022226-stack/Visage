@@ -129,3 +129,4 @@ After setting all six parameters, press **SAVE SELECTION AND PARAMETERS** to sav
 The [Analyze APK workflow](.github/workflows/analyze-apk.yml) runs on pushes and pull requests. It checks the APK archive, reports its SHA-256 and Android manifest metadata, lists the DEX files, and uploads an analysis report as a workflow artifact.
 
 The repository contains the APK binary, not the application source code. The workflow analyzes the APK; it does not rebuild the app.
+It also runs `tests/test_pockettts_parameters.py` to verify that the documented PocketTTS settings and save instruction remain present and in order.
