@@ -153,3 +153,5 @@ The repository contains the APK binary, not the application source code. The wor
 ---
 
 Made by manus
+
+© 2026 Nix Pix. All rights reserved.
