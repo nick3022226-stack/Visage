@@ -1,4 +1,4 @@
-# Android APK
+# Visage - AI chat, Give Him A body.
 
 [![Latest release](https://img.shields.io/badge/latest_release-v1.0.22-blue)](https://github.com/nick3022226-stack/eUAolzYiQBTcTCRw-apk/releases/latest)
 [![Analyze APK](https://github.com/nick3022226-stack/eUAolzYiQBTcTCRw-apk/actions/workflows/analyze-apk.yml/badge.svg?branch=main)](https://github.com/nick3022226-stack/eUAolzYiQBTcTCRw-apk/actions/workflows/analyze-apk.yml)
