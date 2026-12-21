@@ -38,7 +38,7 @@ Read the [How to take care of Visage tutorial](./docs/visage-care-guide.md) for 
 
 ## Setup and installation
 
-Watch the [Visage setup and installation video](./media/visage-setup-and-installation.mp4) while following the instructions below.
+[Play the Visage setup and installation video](https://nick3022226-stack.github.io/Visage/)
 
 ### Get the repository
 
