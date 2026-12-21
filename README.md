@@ -154,6 +154,15 @@ The [Analyze APK workflow](.github/workflows/analyze-apk.yml) runs on pushes and
 
 The repository contains the APK binary, not the application source code. The workflow analyzes the APK; it does not rebuild the app. The PocketTTS test checks the README instructions only, not the APK's runtime behavior.
 
+## Credits & Collaboration
+
+Visage is a collaborative project between Manus and Nix Pix.
+
+- **Nix Pix:** Visage project creator and brand.
+- **Manus:** AI-powered development collaboration.
+
+Thank you to everyone who helped bring Visage to life!
+
 ---
 
 Made by manus
