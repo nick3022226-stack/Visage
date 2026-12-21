@@ -124,9 +124,24 @@ Download [`visage.apk`](./visage.apk) from this repository. On an Android device
 
 After setting all six parameters, press **SAVE SELECTION AND PARAMETERS** to save your settings.
 
+### PocketTTS parameter test
+
+The script `tests/test_pockettts_parameters.py` uses Python's standard-library `unittest` module to check this README's PocketTTS setup section. It performs three checks:
+
+1. Confirms the section includes the **IMPORT REFERENCE VOICE (.WAV)** instruction.
+2. Confirms the five parameter instructions appear with the documented values and in order: Temperature `0.3`, LSD steps `1`, CPU threads `4`, Pause after sentence `0 ms`, and Maximum text tokens per segment `15`.
+3. Confirms **SAVE SELECTION AND PARAMETERS** appears after the final parameter instruction.
+
+Run the test from the repository root with Python 3:
+
+```sh
+python3 tests/test_pockettts_parameters.py
+```
+
+The script needs no third-party Python packages. It checks the README text only; it does not run PocketTTS, inspect audio, or test the APK's runtime settings.
+
 ## Automated analysis
 
-The [Analyze APK workflow](.github/workflows/analyze-apk.yml) runs on pushes and pull requests. It checks the APK archive, reports its SHA-256 and Android manifest metadata, lists the DEX files, and uploads an analysis report as a workflow artifact.
+The [Analyze APK workflow](.github/workflows/analyze-apk.yml) runs on pushes and pull requests and can also be started manually. It runs `tests/test_pockettts_parameters.py` before setting up the Android SDK. It then checks the APK archive, reports its SHA-256 and Android manifest metadata, lists the DEX files, and uploads an analysis report as a workflow artifact.
 
-The repository contains the APK binary, not the application source code. The workflow analyzes the APK; it does not rebuild the app.
-It also runs `tests/test_pockettts_parameters.py` to verify that the documented PocketTTS settings and save instruction remain present and in order.
+The repository contains the APK binary, not the application source code. The workflow analyzes the APK; it does not rebuild the app. The PocketTTS test checks the README instructions only, not the APK's runtime behavior.
