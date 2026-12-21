@@ -11,13 +11,13 @@ Visit the [Visage website](https://8328-iuby6okpqh61p1kfjc66p-8ae84034.us5.manus
 
 ## Download
 
-Download [`eUAolzYiQBTcTCRw.apk`](./eUAolzYiQBTcTCRw.apk) from this repository. On an Android device, open the downloaded APK to install it. Android may ask you to allow installation from the app or browser used to download the file.
+Download [`visage.apk`](./visage.apk) from this repository. On an Android device, open the downloaded APK to install it. Android may ask you to allow installation from the app or browser used to download the file.
 
 ## APK details
 
 | Property | Value |
 |---|---|
-| File | `eUAolzYiQBTcTCRw.apk` |
+| File | `visage.apk` |
 | Version name | `1.0.22` |
 | Version code | `10022` |
 | Minimum Android SDK | `24` (Android 7.0) |
