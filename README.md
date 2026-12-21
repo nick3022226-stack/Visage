@@ -32,6 +32,10 @@ Visit the [Visage website](https://8328-iuby6okpqh61p1kfjc66p-8ae84034.us5.manus
 
 Open the [standalone About Visage page](./about-visage.html).
 
+## Care guide
+
+Read the [How to take care of Visage tutorial](./docs/visage-care-guide.md) for safe installation, use, and maintenance guidance.
+
 ## Setup and installation
 
 ### Get the repository
