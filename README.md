@@ -145,3 +145,7 @@ The script needs no third-party Python packages. It checks the README text only;
 The [Analyze APK workflow](.github/workflows/analyze-apk.yml) runs on pushes and pull requests and can also be started manually. It runs `tests/test_pockettts_parameters.py` before setting up the Android SDK. It then checks the APK archive, reports its SHA-256 and Android manifest metadata, lists the DEX files, and uploads an analysis report as a workflow artifact.
 
 The repository contains the APK binary, not the application source code. The workflow analyzes the APK; it does not rebuild the app. The PocketTTS test checks the README instructions only, not the APK's runtime behavior.
+
+---
+
+Made by manus
