@@ -27,6 +27,81 @@ Download [`visage.apk`](./visage.apk) from this repository. On an Android device
 | File size | 69,083,227 bytes (about 65.9 MiB) |
 | SHA-256 | `800e7eb1eafbd1dda979b6d046e13c6d70a634556a3660b6d7e386d34a339bfa` |
 
+## Visage voice commands
+
+### Lights
+
+1. Turn on the light
+2. Turn on the flashlight
+3. Turn on the torch
+4. Turn off the light
+5. Turn off the flashlight
+6. Turn off the torch
+
+### Timer
+
+7. Set a timer
+8. Start a timer
+9. Run a timer
+10. Begin a timer
+11. Pause the timer
+12. Stop the timer
+13. Hold the timer
+14. Freeze the timer
+15. Resume the timer
+16. Continue the timer
+17. Restart the timer
+18. Cancel the timer
+19. Clear the timer
+
+### Music
+
+20. Play music
+21. Play a song
+22. Dance to music
+23. Listen to music
+24. Start music
+25. Play a beat
+
+### Relaxation
+
+26. Calm down
+27. Relax
+28. Settle down
+29. Take a breath
+30. Help me calm down
+
+### Drawing
+
+31. Draw
+32. Drawing
+33. Sketch
+34. Paint
+
+### Special occasions
+
+35. Get ready for Halloween
+36. Get ready for Thanksgiving
+37. Get ready for Christmas
+38. Get ready for Easter
+39. Get ready for Valentine's Day
+40. Happy birthday
+41. Birthday mode
+
+### Other recognized phrases
+
+42. Good night
+43. I'm sleepy
+44. I'm angry
+45. I'm frustrated
+46. I'm sorry
+47. Thank you
+48. I'm confused
+49. I'm excited
+50. I'm sad
+51. I'm scared
+52. I did it!
+
 ## Automated analysis
 
 The [Analyze APK workflow](.github/workflows/analyze-apk.yml) runs on pushes and pull requests. It checks the APK archive, reports its SHA-256 and Android manifest metadata, lists the DEX files, and uploads an analysis report as a workflow artifact.
