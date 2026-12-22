@@ -35,7 +35,7 @@ Open the [standalone About Visage page](./about-visage.html).
 ## Care guide
 
 Read the [How to take care of Visage tutorial](./docs/visage-care-guide.md) for safe installation, use, and maintenance guidance.
-Watch the [Visage care guide video](./media/visage-care-guide.mp4).
+Watch the [Visage care guide video](https://raw.githubusercontent.com/nick3022226-stack/Visage/main/media/visage-care-guide.mp4).
 
 ## Setup and installation
 
