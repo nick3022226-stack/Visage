@@ -85,6 +85,13 @@ This checks the documented PocketTTS setup text in the README. It does not build
 
 ## Visage voice commands
 
+<details>
+<summary>View the voice command list image</summary>
+
+![Visage voice command list](assets/visage-voice-command-list.png)
+
+</details>
+
 ### Lights
 
 1. Turn on the light
