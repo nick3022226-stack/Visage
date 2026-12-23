@@ -13,6 +13,12 @@
 
 ![Visage features infographic showing the Settings button and controls, face eyes and mouth, microphone, and color bar](assets/visage-features.png)
 
+### Cheek squish
+
+The APK includes a cheek-squish response with a blush overlay and a “SQUISH!” cue. This looping GIF is an illustrative preview based on that behavior, not a screen recording of the app.
+
+![Illustrative looping preview of Visage's cheek-squish response](assets/visage-cheek-squish-preview.gif)
+
 ## App details
 
 ### App detail 1
