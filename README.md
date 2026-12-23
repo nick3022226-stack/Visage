@@ -9,6 +9,19 @@
 
 Meet Visage, an expressive AI companion for Android. Chat by text or voice, share a camera view, and interact with an animated face that can respond with a playful cheek-squish. Visage also brings together everyday tools and activities, including timers, a wake-up alarm, flashlight controls, music, drawing, and relaxation prompts. Personalize the experience by choosing a face color and voice tone, selecting a text-to-speech voice, and setting Visage’s personality. Camera, microphone, location, and notification features require the relevant Android permissions; drawing requires a connection to the art studio.
 
+## Promotional summary
+
+Visage brings text and voice chat together with an expressive animated face. Share a camera view, personalize its appearance and voice, and explore timers, an alarm, flashlight controls, music, drawing, and relaxation prompts.
+
+## Release notes summary — v1.0.22
+
+- Chat with Visage by text or voice, with camera interactions available.
+- Personalize the animated face, voice tone, text-to-speech voice, and personality.
+- Use timers, a wake-up alarm, flashlight controls, music, drawing, and relaxation prompts.
+- See expressive face responses, including the cheek-squish reaction.
+
+Camera, microphone, location, and notification features require Android permissions. Drawing requires a connection to the art studio.
+
 ## App icon
 
 ![Visage app icon](assets/visage-app-icon.png)
