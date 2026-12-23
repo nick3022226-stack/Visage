@@ -13,6 +13,12 @@
 
 ![Visage features infographic showing the Settings button and controls, face eyes and mouth, microphone, and color bar](assets/visage-features.png)
 
+## App details
+
+### App detail 1
+
+![Visage app detail 1](assets/visage-app-detail-1.png)
+
 This repository contains an Android application package (APK) for the app with application ID `com.app.visagecompanion`.
 
 ## Family-friendly rules
