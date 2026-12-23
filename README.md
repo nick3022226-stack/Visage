@@ -42,6 +42,22 @@ This silent looping concept mockup uses Visage’s visual style and is inspired 
 
 ![Illustrative Tickle animation mockup, not captured from the APK](assets/visage-tickle-preview.gif)
 
+### More interaction concept mockups
+
+These silent loops explore possible presentations for voice interaction, camera sharing, and animated responses. They are illustrative concepts—not recordings of the APK or a commitment to specific future implementations. They do not depict live voice recognition; the camera preview shown is an illustration, not camera footage.
+
+#### Voice interaction concept
+
+![Voice interaction concept mockup with a simulated transcript and microphone pulse](assets/visage-voice-concept.gif)
+
+#### Camera sharing concept
+
+![Camera sharing concept mockup with an illustrated preview frame](assets/visage-camera-concept.gif)
+
+#### Animated response concept
+
+![Animated response concept mockup with pulsing blush and a cheerful expression](assets/visage-response-concept.gif)
+
 ## App details
 
 ### App detail 1
