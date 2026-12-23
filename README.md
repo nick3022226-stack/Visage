@@ -266,6 +266,10 @@ The [Analyze APK workflow](.github/workflows/analyze-apk.yml) runs on pushes and
 
 The repository contains the APK binary, not the application source code. The workflow analyzes the APK; it does not rebuild the app. The PocketTTS test checks the README instructions only, not the APK's runtime behavior.
 
+## Reusable Manus skill
+
+This repository includes the [`readme-feature-mockups` skill](skills/readme-feature-mockups/SKILL.md), a reusable workflow for creating README concept previews while distinguishing mockups from verified app captures. [Download the packaged skill](skills/readme-feature-mockups.skill).
+
 ## Credits & Collaboration
 
 Visage is a collaborative project between Manus and Nix Pix.
