@@ -36,6 +36,12 @@ The APK includes a cheek-squish response with a blush overlay and a “SQUISH!�
 
 ![Illustrative looping preview of Visage's cheek-squish response](assets/visage-cheek-squish-preview.gif)
 
+### Tickle animation mockup
+
+This silent looping concept mockup uses Visage’s visual style and is inspired by the APK’s petting and giggling states. It is not a captured APK animation, and a Tickle-specific animation is not confirmed as an app feature.
+
+![Illustrative Tickle animation mockup, not captured from the APK](assets/visage-tickle-preview.gif)
+
 ## App details
 
 ### App detail 1
