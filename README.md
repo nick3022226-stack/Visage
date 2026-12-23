@@ -245,3 +245,4 @@ Thank you to everyone who helped bring Visage to life!
 Made by manus
 
 © 2026 Nix Pix. All rights reserved.
+Meet Visage, an expressive AI companion for Android. Chat by text or voice, share a camera view, and interact with an animated face that can respond with a playful cheek-squish. Visage also brings together everyday tools and activities, including timers, a wake-up alarm, flashlight controls, music, drawing, and relaxation prompts. Personalize the experience by choosing a face color and voice tone, selecting a text-to-speech voice, and setting Visage’s personality. Camera, microphone, location, and notification features require the relevant Android permissions; drawing requires a connection to the art studio.
