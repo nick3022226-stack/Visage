@@ -23,6 +23,12 @@
 
 ![Visage app detail 2](assets/visage-app-detail-2.png)
 
+### App detail 3 — mockup
+
+This is a generated mockup based on the APK’s visual elements, not a screenshot captured from a running device.
+
+![Visage main-screen mockup showing the face, settings button, microphone button, and color bar](assets/visage-app-detail-3-mockup.png)
+
 This repository contains an Android application package (APK) for the app with application ID `com.app.visagecompanion`.
 
 ## Family-friendly rules
