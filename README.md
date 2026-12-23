@@ -9,11 +9,9 @@
 
 ![Visage app icon](assets/visage-app-icon.png)
 
-## Settings mockup
+## Visage features
 
-This annotated mockup shows the in-app settings recovered from the APK's bundled interface code; it is a mockup, not an APK screenshot. It highlights Face Color, Voice Tone (Low/Warm/Bright), TTS Voice (English UK/US), Visage Personality, and Wake-Up Alarm.
-
-![Annotated Visage Settings mockup based on APK controls](assets/visage-settings-mockup-arrows.png)
+![Visage features infographic showing the Settings button and controls, face eyes and mouth, microphone, and color bar](assets/visage-features.png)
 
 This repository contains an Android application package (APK) for the app with application ID `com.app.visagecompanion`.
 
