@@ -19,6 +19,10 @@
 
 ![Visage app detail 1](assets/visage-app-detail-1.png)
 
+### App detail 2
+
+![Visage app detail 2](assets/visage-app-detail-2.png)
+
 This repository contains an Android application package (APK) for the app with application ID `com.app.visagecompanion`.
 
 ## Family-friendly rules
